@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gallery</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: #f5f5f7;
+      color: #1d1d1f;
+      min-height: 100vh;
+      padding: 40px 20px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
+    header {
+      text-align: center;
+      margin-bottom: 48px;
+      max-width: 600px;
+    }
+
+    header h1 {
+      font-size: 2rem;
+      font-weight: 600;
+      letter-spacing: -0.02em;
+      margin-bottom: 8px;
+    }
+
+    header p {
+      color: #6e6e73;
+      font-size: 1.05rem;
+    }
+
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 28px;
+      width: 100%;
+      max-width: 900px;
+      /* slight left/right breathing room so it doesn't feel overly centered */
+      margin: 0 auto;
+    }
+
+    .card {
+      background: #ffffff;
+      border-radius: 16px;
+      overflow: hidden;
+      text-decoration: none;
+      color: inherit;
+      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.06);
+      transition: transform 0.25s ease, box-shadow 0.25s ease;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .card:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 12px 32px rgba(0, 0, 0, 0.12);
+    }
+
+    .card-image {
+      width: 100%;
+      aspect-ratio: 4 / 3;
+      background: #e8e8ed;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+    }
+
+    .card-image img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    /* Placeholder style when no image is set yet */
+    .card-image .placeholder {
+      color: #aeaeb2;
+      font-size: 0.9rem;
+      font-weight: 500;
+    }
+
+    .card-title {
+      padding: 16px 18px;
+      font-size: 1.05rem;
+      font-weight: 500;
+      text-align: center;
+      background: #fff;
+    }
+
+    /* Make it easy to spot the placeholders */
+    .card-title.placeholder-text {
+      color: #aeaeb2;
+    }
+
+    footer {
+      margin-top: 64px;
+      color: #8e8e93;
+      font-size: 0.85rem;
+    }
+
+    @media (max-width: 600px) {
+      .gallery {
+        grid-template-columns: 1fr 1fr;
+        gap: 16px;
+      }
+
+      header h1 {
+        font-size: 1.6rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Gallery</h1>
+    <p>Click any card to explore</p>
+  </header>
+
+  <div class="gallery">
+
+    <!-- Card 1 -->
+    <a href="#" class="card" id="card-1">
+      <div class="card-image">
+        <!-- Replace the whole <div class="placeholder"> with <img src="your-image.jpg" alt="Name"> -->
+        <div class="placeholder">Image 1</div>
+      </div>
+      <div class="card-title placeholder-text">Title 1</div>
+    </a>
+
+    <!-- Card 2 -->
+    <a href="#" class="card" id="card-2">
+      <div class="card-image">
+        <div class="placeholder">Image 2</div>
+      </div>
+      <div class="card-title placeholder-text">Title 2</div>
+    </a>
+
+    <!-- Card 3 -->
+    <a href="#" class="card" id="card-3">
+      <div class="card-image">
+        <div class="placeholder">Image 3</div>
+      </div>
+      <div class="card-title placeholder-text">Title 3</div>
+    </a>
+
+    <!-- Card 4 -->
+    <a href="#" class="card" id="card-4">
+      <div class="card-image">
+        <div class="placeholder">Image 4</div>
+      </div>
+      <div class="card-title placeholder-text">Title 4</div>
+    </a>
+
+    <!-- Card 5 -->
+    <a href="#" class="card" id="card-5">
+      <div class="card-image">
+        <div class="placeholder">Image 5</div>
+      </div>
+      <div class="card-title placeholder-text">Title 5</div>
+    </a>
+
+    <!-- Card 6 -->
+    <a href="#" class="card" id="card-6">
+      <div class="card-image">
+        <div class="placeholder">Image 6</div>
+      </div>
+      <div class="card-title placeholder-text">Title 6</div>
+    </a>
+
+  </div>
+
+  <footer>
+    Add your images, titles and links later
+  </footer>
+
+</body>
+</html>
